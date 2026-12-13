@@ -1,6 +1,6 @@
 # PRD: Cart Recovery & Frictionless Checkout Flow
 
-**Owner:** Sarthak Budgujar | **Status:** Proposed (v1.0) | **Target Release:** Q1
+**Owner:** Sarthak | **Status:** Proposed (v1.0) | **Target Release:** Q1
 
 ---
 
